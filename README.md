@@ -1,16 +1,28 @@
-# quotes
+# Flutter Quote Generator App
 
-A new Flutter project.
+A simple and clean Flutter application that fetches random quotes from a public API and displays them in a modern UI.
 
-## Getting Started
+## 🚀 Features
+- Fetches quotes from API
+- Refresh quote with one tap
+- Clean and minimal UI
+- Flutter + HTTP package
 
-This project is a starting point for a Flutter application.
+## 🛠️ Tech Stack
+- Flutter
+- Dart
+- REST API
+- HTTP Package
 
-A few resources to get you started if this is your first Flutter project:
+## 📦 API Used
+- https://zenquotes.io/
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 🧠 Learning Outcome
+- REST API integration in Flutter
+- Async programming
+- JSON parsing
+- Android permissions
+- Error handling
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 👨‍💻 Author
+Ayan Maity
